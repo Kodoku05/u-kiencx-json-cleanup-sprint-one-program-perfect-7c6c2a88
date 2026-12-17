@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// JSON Cleanup Sprint: the entry text is the JavaScript program itself.
+// JSON Cleanup Sprint: the entry text is the JavaScript program itself (gate 1-1000).
 // Design: one pass into a Map keeps the FIRST record per id (later
 // duplicates, even with different data, are dropped); a numeric comparator
 // (not subtraction, not string order) sorts negatives and large safe
